@@ -1,0 +1,58 @@
+/* Empiece la tarea aquí */
+
+/* Estilos generales */
+body {
+    background-color: #edf2fb;
+    color: black; 
+    font-family: "Nunito", sans-serif;
+}
+
+/* Estilo para el encabezado */
+header {    
+    background: linear-gradient(120deg, #405adc, #3c1cb1);
+    text-align: center; 
+    color: white; 
+}
+
+/* Estilo para la imagen */
+
+img {
+    border-radius: 20%;
+    
+}
+/* Estilo para las secciones */
+section {
+    background-color: white;
+    border: #3c1cb1 solid 2px;
+    border-radius: 15px; 
+    text-align: left; 
+    font-size: 15px;
+}
+
+/* Estilo para los títulos */
+h2 {
+    color: #4d68ef;
+    border-bottom: 2px solid #a48bff; 
+}
+
+/* Estilo para las listas */
+
+ul li:first-child {
+    font-weight: bold; 
+}
+
+ol li:last-child {
+    color: #3c1cb1;
+}
+
+/* Estilo para las referencias */
+a {
+    text-decoration: none;
+}
+
+/* Estilo para el pie de página */
+footer {
+    background-color: #3c1cb1;
+    text-align: center;
+    color: white;
+}
